@@ -9,4 +9,4 @@ Prérequis : PHP 8.1+, MySQL/MariaDB (XAMPP, WAMP, Laragon).
 4. Ouvrir http://localhost/tp-php-mysql/
 
 Compte de test (TP 05) : `admin` / `Admin123!`
-Projet pédagogique : à renforcer avant toute mise en production.
+
