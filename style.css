@@ -1,0 +1,7 @@
+:root{color-scheme:light dark}
+body{font:16px/1.6 Verdana,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}
+h1{border-bottom:4px solid #4f5b93}
+input,textarea,button{font:inherit;padding:.4rem;margin:.2rem 0;max-width:100%}
+button{background:#4f5b93;color:#fff;border:0;border-radius:4px;padding:.4rem 1rem;cursor:pointer}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #8886;padding:.4rem;text-align:left}
+label{display:block}.err{color:#d33}.ok{color:#192}form.inline{display:inline}
